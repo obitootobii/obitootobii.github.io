@@ -94,9 +94,9 @@
         <!-- APNI PHOTO KA NAAM YAHAN DAALEIN -->
         <img src="https://raw.githubusercontent.com/obitootobii/obitootobii.github.io/refs/heads/main/Screenshot_20261126-080417.png" alt="Birthday" class="photo-frame" id="friend-photo">
         
-        <h1>HAPPY BIRTHDAY!</h1>
-        <p>Wishing you a year full of code and zero bugs.</p>
-        <p style="font-size: 14px; color: #888;">- From your hacker friend</p>
+        <h1>HAPPY BIRTHDAY TO U KITTU ✨💕</h1>
+        <p>Wishing you a year filled with happiness, success, love, laughter, and countless beautiful memories ✨🫂.. </p>
+        <p style="font-size: 14px; color: #888;">- From your Choco</p>
         
         <button onclick="surprise()">🎁 Click for Surprise</button>
     </div>
@@ -108,8 +108,8 @@
             "> Initializing System...\n",
             "> Bypassing Security Protocols...\n",
             "> Access Granted.\n",
-            "> Searching Target Database...\n",
-            "> Target Found: [FRIEND'S NAME]\n",
+            "> Searching Target KITTU BBY👉👈...\n",
+            "> Target Found: [KITTU 👀]\n",
             "> Decrypting Secret Message...\n",
             "> Message Decrypted Successfully!\n"
         ];
@@ -140,11 +140,35 @@
         window.onload = typeHacker;
 
         // Confetti Surprise Function
+                // Asli Confetti Surprise Function
         function surprise() {
-            alert("🎉 Surprise! Aapka din shubh ho! 🎉 \n(Confetti effect yahan aayega)");
-            // Yahan hum aage chalkar confetti library add kar sakte hain
+            confetti({
+                particleCount: 150,
+                spread: 70,
+                origin: { y: 0.6 }
+            });
+            setTimeout(() => {
+                confetti({
+                    particleCount: 100,
+                    angle: 60,
+                    spread: 55,
+                    origin: { x: 0 }
+                });
+            }, 250);
+            setTimeout(() => {
+                confetti({
+                    particleCount: 100,
+                    angle: 120,
+                    spread: 55,
+                    origin: { x: 1 }
+                });
+            }, 400);
         }
     </script>
+    
+    <!-- Ye line Confetti library ko load karegi -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
 
 </body>
 </html>
+
