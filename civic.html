@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Jan Seva - Report an Issue</title>
+    <style>
+        body { background: #f4f6f9; color: #333; font-family: Arial; padding: 20px; }
+        .container { background: white; padding: 30px; border-radius: 8px; max-width: 500px; margin: auto; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        h1 { color: #0056b3; text-align: center; font-size: 24px; }
+        label { font-weight: bold; margin-top: 15px; display: block; }
+        input, select, textarea { width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box;}
+        button { width: 100%; padding: 12px; background: #0056b3; color: white; border: none; border-radius: 5px; font-size: 16px; margin-top: 20px; cursor: pointer;}
+        button:hover { background: #004494; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🇮🇳 Jan Seva Portal</h1>
+        <p style="text-align: center; color: #666;">Apne area ki samasya yahan report karein.</p>
+
+        <form id="issueForm">
+            <label>Apna Naam:</label>
+            <input type="text" id="name" required>
+
+            <label>Samasya ki Category:</label>
+            <select id="category">
+                <option value="Garbage">Kachra (Garbage)</option>
+                <option value="Water">Paani ki Samasya (Water)</option>
+                <option value="Road">Sadak (Road)</option>
+                <option value="Light">Street Light</option>
+            </select>
+
+            <label>Location / Mohalla:</label>
+            <input type="text" id="location" required>
+
+            <label>Details (Kya problem hai?):</label>
+            <textarea id="details" rows="3" required></textarea>
+
+            <button type="submit">Report Submit Karein</button>
+        </form>
+    </div>
+</body>
+  </html>
