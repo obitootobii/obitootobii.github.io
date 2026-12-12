@@ -38,5 +38,34 @@
             <button type="submit">Report Submit Karein</button>
         </form>
     </div>
+    <script>
+    document.getElementById('issueForm').addEventListener('submit', function(e) {
+        e.preventDefault(); // Page refresh hone se roko
+        
+        // Form ka data uthao
+        let reportData = {
+            name: document.getElementById('name').value,
+            category: document.getElementById('category').value,
+            location: document.getElementById('location').value,
+            details: document.getElementById('details').value,
+            time: new Date().toLocaleString()
+        };
+
+        // Node.js server ko bhejo
+        fetch('http://localhost:3000/api/report', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(reportData)
+        })
+        .then(response => response.json())
+        .then(data => {
+            alert("✅ Aapki complaint successfully darj ho gayi hai!");
+            document.getElementById('issueForm').reset(); // Form khali karo
+        })
+        .catch(error => {
+            alert("❌ Server se connect nahi ho paya. Kya server chalu hai?");
+        });
+    });
+    </script>
 </body>
   </html>
